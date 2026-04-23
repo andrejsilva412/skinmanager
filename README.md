@@ -1,0 +1,2 @@
+# skinmanager
+Lazarus Skin Componente
